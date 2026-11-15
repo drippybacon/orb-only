@@ -6,10 +6,6 @@ Removes the side number panels from the hitpoints, prayer, run energy and specia
 | :---: | :---: |
 | <img src="docs/images/orbs-vertical.png" alt="Circular orbs in a vertical layout with centered values" height="320"> | <img src="docs/images/orbs-minimap.png" alt="Circular orbs around the minimap with centered values" height="320"> |
 
-## Install
-
-Open **Plugin Hub** in RuneLite, search for **Orb Only**, and install it. Open its settings to customise the display.
-
 ## Labels
 
 Labels are on by default. Choose a **Label position**:
